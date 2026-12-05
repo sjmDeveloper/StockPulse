@@ -160,9 +160,6 @@ void Widget::on_add_item_clicked()
             else add_table_values(inputs);
             
         }
-    }
-    else
-    {
-    }
+    } 
     delete msg;
 }
