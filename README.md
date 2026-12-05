@@ -54,7 +54,7 @@ Make sure you have the following installed on your system (Linux):
 
 ## Database Schema
 
-The application automatically initializes a local SQLite database (`stockpulse.db`) with the following table structure:
+The application automatically initializes a local SQLite database (`items.db`) with the following table structure:
 
 | Column | Type | Description |
 | :--- | :--- | :--- |
