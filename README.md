@@ -28,7 +28,7 @@ Make sure you have the following installed on your system (Linux):
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/sjmDeveloper/StockPulse
    cd StockPulse
    ```
 
