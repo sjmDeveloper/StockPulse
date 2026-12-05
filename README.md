@@ -2,6 +2,10 @@
 
 A lightweight, high-performance desktop inventory management application built with **C++** and **Qt 6**. StockPulse provides a clean interface for tracking product stock, pricing, and quantities with local **SQLite** database persistence.
 
+## Screenshots
+
+![StockPulse Main Interface](photosApp/table.png)
+
 ## Features
 
 * **Inventory Management:** Add and track items with attributes for `Name`, `Price`, and `Count`.
