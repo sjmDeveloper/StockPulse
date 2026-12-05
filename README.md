@@ -20,13 +20,25 @@ A lightweight, high-performance desktop inventory management application built w
 * **Database:** SQLite3
 * **Build System:** CMake
 
-## Prerequisites
+## Requirements
 
-Make sure you have the following installed on your system (Linux):
+To build and run **StockPulse**, ensure your system meets the following software and library requirements:
 
-* C++ Compiler (`g++` or `clang++`)
-* `CMake` (version 3.16 or higher)
-* `Qt 6` development libraries (including `qt6-base-dev` and SQLite drivers)
+* **Operating System:** Linux (Ubuntu 22.04+ / Debian-based distributions recommended), Windows, or macOS.
+* **C++ Compiler:** GCC (`g++` 9+) or Clang (`clang++` 10+) with C++17 support.
+* **Build Tool:** `CMake` (version 3.16 or higher).
+* **Qt 6 Libraries:**
+  * `qt6-base-dev` (Core & Widgets modules)
+  * `libqt6sql6-sqlite` (Qt6 SQLite database driver)
+* **Database Engine:** `SQLite3` (`libsqlite3-dev`)
+
+### Quick Install (Ubuntu / Debian)
+
+You can install all required dependencies in one command:
+
+```bash
+sudo apt update && sudo apt install -y build-essential cmake qt6-base-dev libqt6sql6-sqlite libsqlite3-dev
+```
 
 ## Build & Run
 
