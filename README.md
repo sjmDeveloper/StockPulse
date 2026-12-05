@@ -31,7 +31,20 @@ To build and run **StockPulse**, ensure your system meets the following software
   * `qt6-base-dev` (Core & Widgets modules)
   * `libqt6sql6-sqlite` (Qt6 SQLite database driver)
 * **Database Engine:** `SQLite3` (`libsqlite3-dev`)
+## Quick Windows Setup & Installation
 
+### Option A: Download Pre-built Release
+1. Go to the [Releases](https://github.com) page.
+2. Download the latest archive for Windows (`StockPulse-Windows.zip`).
+3. Extract the archive and run `StockPulse.exe` (run `windeployqt.exe` on the executable if required to include necessary Qt DLLs).
+
+### Option B: Build from Source on Windows
+Choose one of the following development environments:
+* **Official Qt Online Installer (Recommended):** Download the [Qt Installer](https://qt.io), select Qt 6.x with MinGW/MSVC and CMake, and add their `bin` directories to your Windows System PATH.
+* **MSYS2:** Install [MSYS2](https://msys2.org), open the UCRT64 terminal, and run:
+  ```bash
+  pacman -S mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-cmake mingw-w64-ucrt-x86_64-qt6-base
+  ```
 ### Quick Install (Ubuntu / Debian)
 
 You can install all required dependencies in one command:
